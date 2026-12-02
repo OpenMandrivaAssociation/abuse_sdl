@@ -6,10 +6,10 @@
 Summary:	The classic Crack-Dot-Com game
 Name:		%{oname}_sdl
 Version:	0.9.1
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		Games/Arcade
-URL:		https://abuse.zoy.org/
+URL:		http://abuse.zoy.org/
 Source0:	https://github.com/Xenoveritas/abuse/archive/refs/tags/v%{version}.tar.gz
 Patch:		abuse-0.9.1-compile.patch
 BuildRequires:	imagemagick
